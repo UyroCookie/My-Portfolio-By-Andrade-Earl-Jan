@@ -229,3 +229,88 @@ section {
 ::-webkit-scrollbar-track{
     background-color: var(--bg-color);
 }
+
+.skills{
+    margin: 0 auto;
+}
+
+.skill-bars{
+    padding: 25px 30px;
+    background: var(--second-bg-color);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.skill-bars .bar{
+    margin: 20px 0;
+}
+
+.skill-bars .bar:first-child{
+    margin-top: 0px;
+}
+
+.skill-bars .bar .info span{
+    color: var(--text-color);
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.skill-bars .bar .progress-line{
+    height: 10px;
+    width: 100%;
+    background: white;
+    position: relative;
+    border-radius: 10px;
+}
+
+.bar .progress-line span{
+    height: 100%;
+    position: absolute;
+    border-radius: 10px;
+    background: var(--main-color);
+    cursor: pointer;
+}
+
+.bar .progress-line.java span{
+    width: 90%;
+    background-color: var(--main-color);
+    box-shadow: 0 0 10px var(--main-color);
+    transition: 0.3s ease;
+}
+
+.bar .progress-line.net span{
+    width: 90%;
+    background-color: var(--main-color);
+    box-shadow: 0 0 10px var(--main-color);
+    transition: 0.3s ease;
+}
+
+.bar .progress-line.cpp span{
+    width: 90%;
+    background-color: var(--main-color);
+    box-shadow: 0 0 10px var(--main-color);
+    transition: 0.3s ease;
+}
+
+.bar .progress-line.html span{
+    width: 70%;
+    background-color: var(--main-color);
+    box-shadow: 0 0 10px var(--main-color);
+    transition: 0.3s ease;
+}
+
+.bar .progress-line.css span{
+    width: 60%;
+    background-color: var(--main-color);
+    box-shadow: 0 0 10px var(--main-color);
+    transition: 0.3s ease;
+}
+
+.bar .progress-line.js span{
+    width: 70%;
+    background-color: var(--main-color);
+    box-shadow: 0 0 10px var(--main-color);
+    transition: 0.3s ease;
+}
