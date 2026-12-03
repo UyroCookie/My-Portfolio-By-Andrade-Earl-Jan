@@ -314,3 +314,82 @@ section {
     box-shadow: 0 0 10px var(--main-color);
     transition: 0.3s ease;
 }
+
+.heading {
+    text-align: center;
+    font-size: 7rem;
+    margin: 5rem 0;
+}
+
+.projects {
+    background-color: var(--bg-color);
+    color: black;
+}
+
+.project-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.projects h2{
+    color: var(--text-color);
+}
+
+.projects-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.projects-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--main-color);
+    height: 600px;
+    border-radius: 3rem;
+    cursor: pointer;
+    border: 5px solid transparent;
+    transition: 0.4s ease-in-out;
+}
+
+.projects-box:hover{
+    background-color: var(--second-bg-color);
+    color: var(--main-color);
+    border: 5px solid var(--main-color);
+    transform: scale(1.03);
+}
+
+.projects-info{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
+}
+
+.projects-icon{
+    width: 50%;
+    height: 50%;
+    object-fit: cover;
+    transition: 0.4s ease-in-out;
+}
+
+.projects-box:hover .projects-icon {
+    filter: invert(39%) sepia(32%) saturate(3994%) hue-rotate(1deg) brightness(103%) contrast(104%);
+}
+
+.projects-info h4{
+    font-size: 3rem;
+    margin: 2rem 0;
+    font-weight: 800;
+}
+
+.projects-info p{
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 1.7;
+}
